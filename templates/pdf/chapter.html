@@ -1,0 +1,23 @@
+<div class="chapter">
+  <h1>{{ chapter.title }}</h1>
+
+  {% for section in chapter.sections %}
+    <div class="section">
+
+      {% if section.type == "intro_personal" %}
+        <h2>Einordnung</h2>
+        <p>{{ section.content }}</p>
+
+      {% elif section.type == "knowledge" %}
+        <h2>Praxiswissen</h2>
+        <p>{{ section.content }}</p>
+
+      {% elif section.type == "reflection_personal" %}
+        <h2>Individuelle Einordnung</h2>
+        <p>{{ section.content }}</p>
+
+      {% endif %}
+
+    </div>
+  {% endfor %}
+</div>
